@@ -67,12 +67,6 @@ I am currently pursuing a **Bachelor of Computer Science (Data Engineering) with
 
 ---
 
-### 📊 GitHub Stats
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=dqstna&show_icons=true&theme=graywhite&hide_border=true&include_all_commits=true&count_private=true" alt="Damia's GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dqstna&layout=compact&langs_count=6&theme=graywhite&hide_border=true" alt="Top Languages" />
-</div>
-
 <!--
 **damiaqistina-cell/damiaqistina-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
